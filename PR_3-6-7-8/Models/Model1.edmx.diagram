@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="7115c4f1c1d34869b6f3fa7fc889a2bd" Name="Diagram1">
+        <EntityTypeShape EntityType="AutoCenterModel.Accounts" Width="1.5" PointX="0.75" PointY="12.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.AutoParts" Width="1.5" PointX="3" PointY="1.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.Brands" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.Cars" Width="1.5" PointX="3" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.CarSales" Width="1.5" PointX="5.25" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.CarSupplies" Width="1.5" PointX="7.75" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.Clients" Width="1.5" PointX="3" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.Employees" Width="1.5" PointX="3" PointY="12.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.EquipmentSupplies" Width="1.5" PointX="7.75" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.Genders" Width="1.5" PointX="0.75" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.Orders" Width="1.5" PointX="5.25" PointY="2.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.OrderStatus" Width="1.5" PointX="3" PointY="17.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.OrderTypes" Width="1.5" PointX="3" PointY="19.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.PartSupplies" Width="1.5" PointX="7.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.Professions" Width="1.5" PointX="0.75" PointY="14.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.RepairEquipments" Width="1.5" PointX="9.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.Supplies" Width="1.5" PointX="10" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="AutoCenterModel.sysdiagrams" Width="1.5" PointX="9.75" PointY="7.75" IsExpanded="true" />
+        <AssociationConnector Association="AutoCenterModel.FK_Employees_Accounts" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_AutoParts_Brands" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Orders_AutoParts" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Cars_Brands" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_CarSales_Cars" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Orders_Cars" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_CarSales_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_CarSales_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Supplies_CarSupplies" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Clients_Genders" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Orders_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Employees_Genders" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Employees_Professions" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Orders_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Supplies_EquipmentSupplies" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Orders_OrderStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Orders_OrderTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="AutoCenterModel.FK_Supplies_PartSupplies" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
